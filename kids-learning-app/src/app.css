@@ -1,0 +1,40 @@
+body {
+  margin: 0;
+  font-family: Comic Sans MS, cursive;
+  background: linear-gradient(to right, #a1c4fd, #c2e9fb);
+}
+
+.home {
+  text-align: center;
+  padding: 30px;
+}
+
+.title {
+  font-size: 40px;
+  color: #ff4081;
+  margin-bottom: 30px;
+}
+
+.card-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+.card {
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+  font-size: 20px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+  text-decoration: none;
+  color: black;
+}
+
+.card:hover {
+  transform: scale(1.1);
+  background: #ffeb3b;
+}

@@ -1,0 +1,34 @@
+.colors-page {
+  min-height: 100vh;
+  background: linear-gradient(
+    270deg,
+    #ff9a9e,
+    #fad0c4,
+    #fbc2eb,
+    #a6c1ee,
+    #84fab0
+  );
+  background-size: 800% 800%;
+  animation: rainbowMove 12s ease infinite;
+  text-align: center;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  min-height: 100vh;     /* use min-height instead of height */
+  padding-top: 40px;     /* reduce top space */
+ 
+  overflow: hidden;      /* 🔥 stops scrolling */
+}
+.color-box {
+  width: 280px;
+  height: 280px;
+  margin-top: 20px;
+  border-radius: 25px;
+  border: 6px solid white;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+}
+.color-box:hover {
+  transform: scale(1.08);
+}

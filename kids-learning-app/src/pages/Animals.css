@@ -1,0 +1,41 @@
+.animals-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #56ab2f, #a8e063);
+  text-align: center;
+  padding: 20px;
+   display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  min-height: 100vh;     /* use min-height instead of height */
+  padding-top: 40px;     /* reduce top space */
+ 
+  overflow: hidden;      /* 🔥 stops scrolling */
+}
+
+.content img {
+  width: 250px;
+  margin-top: 20px;
+}
+
+.nav-btn {
+  font-size: 30px;
+  background: white;
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+}
+
+.back-btn {
+  margin-bottom: 20px;
+}
+
+.bottom-bar span {
+  margin: 5px;
+  cursor: pointer;
+}
+
+.active-letter {
+  font-weight: bold;
+  color: red;
+}

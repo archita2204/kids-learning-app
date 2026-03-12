@@ -1,0 +1,30 @@
+const alphabetData = [
+  { letter: "A", word: "Apple", image: "/images/apple.png" },
+  { letter: "B", word: "Ball", image: "/images/ball.png" },
+  { letter: "C", word: "Cat", image: "/images/cat.png" },
+  { letter: "D", word: "Dog", image: "/images/dog.png" },
+  { letter: "E", word: "Elephant", image: "/images/elephant.png" },
+  { letter: "F", word: "Fish", image: "/images/fish.png" },
+  { letter: "G", word: "Grapes", image: "/images/grapes.png" },
+  { letter: "H", word: "Hen", image: "/images/hen.png" },
+  { letter: "I", word: "Ice Cream", image: "/images/icecream.png" },
+  { letter: "J", word: "Jug", image: "/images/jug.png" },
+  { letter: "K", word: "Kite", image: "/images/kite.png" },
+  { letter: "L", word: "Lion", image: "/images/lion.png" },
+  { letter: "M", word: "Mango", image: "/images/mango.png" },
+  { letter: "N", word: "Nest", image: "/images/nest.png" },
+  { letter: "O", word: "Orange", image: "/images/orange.png" },
+  { letter: "P", word: "Parrot", image: "/images/parrot.png" },
+  { letter: "Q", word: "Queen", image: "/images/queen.png" },
+  { letter: "R", word: "Rabbit", image: "/images/rabbit.png" },
+  { letter: "S", word: "Sun", image: "/images/sun.png" },
+  { letter: "T", word: "Tiger", image: "/images/tiger.png" },
+  { letter: "U", word: "Umbrella", image: "/images/umbrella.png" },
+  { letter: "V", word: "Van", image: "/images/van.png" },
+  { letter: "W", word: "Watch", image: "/images/watch.png" },
+  { letter: "X", word: "Xylophone", image: "/images/xylophone.png" },
+  { letter: "Y", word: "Yak", image: "/images/yak.png" },
+  { letter: "Z", word: "Zebra", image: "/images/zebra.png" }
+]
+
+export default alphabetData
